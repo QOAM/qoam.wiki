@@ -14,7 +14,7 @@ The API returns all data in pages of 1000, with pages starting at 1. So for exam
 Page 1 is the default page and can be skipped.
 
 ####Returned data type
-By default the API returns XML, but offers the capability of returning data in JSON format. Simply append `?type=json` to the url, or `?page=11&type=json`  fi requesting any other page than the default one.
+By default the API returns XML, but offers the capability of returning data in JSON format. Simply append `?type=json` to the url, or `?page=11&type=json`  if requesting any other page than the default one.
 
 ###Journals
 The url to request the initial 1000 Journals is:
