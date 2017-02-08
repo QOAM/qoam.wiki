@@ -9,7 +9,7 @@ It exposes the following data:
 The API doesn't yet offer any querying capabilities, so it will return *all* Journals, *all* Base Score Cards, etc.
 
 ##Performing Requests
-The API returns all data in pages of 1000, with pages starting at 1. So for example, when asking for page 1 of Journals, the API will return Journals 1 until 1000, ordered by title. Page 2 will return Journals 1001 until 2001, and so forth.
+The API returns all data in pages of 1000, with pages starting at 1. So for example, when asking for page 1 of Journals, the API will return Journals 1 until 1001, ordered by title. Page 2 will return Journals 1002 until 2002, and so forth.
 
 Page 1 is the default page and can be skipped.
 
