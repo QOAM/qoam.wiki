@@ -3,9 +3,9 @@ De QOAM API is currently in its initial version.
 
 It exposes the following data:
  - Journals
- - Journal Score Cards
+ - Score Cards
 
-The API doesn't yet offer any querying capabilities, so it will return *all* Journals, *all* Journal Score Cards.
+The API doesn't yet offer any querying capabilities, so it will return *all* Journals, *all* Score Cards.
 
 ## Performing Requests
 The API returns all data in pages of 1000, with pages starting at 1. So for example, when asking for page 1 of Journals, the API will return Journals 1 until 1001, ordered by title. Page 2 will return Journals 1002 until 2002, and so forth.
@@ -32,9 +32,9 @@ If you want page 3 of the journals, in JSON format:
 /api/journals?page=3&type=json
 ```
 
-### Journal Score Cards
+### Score Cards
 
-The url to request the initial 1000 Valuation Score Cards is:
+The url to request the initial 1000 Score Cards is:
 
 ```
 /api/score/valuationScoreCards
