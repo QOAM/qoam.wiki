@@ -3,8 +3,7 @@ De QOAM API is currently in its initial version.
 
 It exposes the following data:
  - Journals
- - Base Score Cards
- - Valuation Score Cards
+ - Journal Score Cards
 
 The API doesn't yet offer any querying capabilities, so it will return *all* Journals, *all* Base Score Cards, etc.
 
@@ -33,15 +32,7 @@ If you want page 3 of the journals, in JSON format:
 /api/journals?page=3&type=json
 ```
 
-### Base Score Cards
-
-The url to request the initial 1000 Base Score Cards is:
-
-```
-/api/score/baseScoreCards
-```
-
-### Valuation Score Cards
+### Journal Score Cards
 
 The url to request the initial 1000 Valuation Score Cards is:
 
